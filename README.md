@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Polad 👋
 
-<!--
-**poladai/poladai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Agent Builder | AI Automation | LLMs
 
-Here are some ideas to get you started:
+I build AI agents, intelligent automation systems, and LLM-powered workflows
+designed to solve real-world business problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I Build
+
+- AI Agents
+- AI Automation
+- LLM Applications
+- n8n Workflows
+- RAG & Knowledge Assistants
+- AI Chatbots
+- Business Process Automation
+
+## 🛠️ Technologies & Tools
+
+**AI & LLMs**
+- Large Language Models (LLMs)
+- AI Agents
+- RAG
+- Prompt Engineering
+
+**Automation**
+- n8n
+- Workflow Automation
+- API Integrations
+
+## 🌱 Currently Exploring
+
+AI Agents • LLMs • RAG • AI Automation • Intelligent Workflows
+
+---
+
+**Building practical AI systems that turn ideas into automation.**
